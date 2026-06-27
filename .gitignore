@@ -1,0 +1,13 @@
+# Compiled binaries (go build output)
+/bin/
+*.exe
+*.out
+
+# Test / coverage artifacts
+*.test
+coverage.out
+
+# Editor/OS noise
+.DS_Store
+.idea/
+.vscode/
