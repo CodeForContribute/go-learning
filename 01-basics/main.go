@@ -43,12 +43,12 @@ func variablesAndTypes() {
 	// `int` is 64-bit on modern machines. Use `int` unless you have a reason not to.
 	var (
 		i  int     = -42
-		u  uint    = 42       // unsigned, can't be negative
-		f  float64 = 3.14     // default float type; prefer over float32
-		b  bool    = true     // JAVA: boolean
-		r  rune    = 'A'      // a Unicode code point — alias for int32
-		by byte    = 0xFF     // alias for uint8
-		s  string  = "hello"  // immutable, UTF-8 bytes
+		u  uint    = 42      // unsigned, can't be negative
+		f  float64 = 3.14    // default float type; prefer over float32
+		b  bool    = true    // JAVA: boolean
+		r  rune    = 'A'     // a Unicode code point — alias for int32
+		by byte    = 0xFF    // alias for uint8
+		s  string  = "hello" // immutable, UTF-8 bytes
 	)
 	fmt.Println(i, u, f, b, r, by, s)
 

@@ -19,10 +19,10 @@ func arrays() {
 	fmt.Println("\n-- arrays (fixed size, rarely used directly) --")
 
 	// An array's length is part of its type: [3]int is different from [4]int.
-	var a [3]int          // zero value: [0 0 0]
+	var a [3]int // zero value: [0 0 0]
 	a[0] = 10
-	b := [3]int{1, 2, 3}  // literal
-	c := [...]int{1, 2}   // [...] = "count the elements for me" => [2]int
+	b := [3]int{1, 2, 3} // literal
+	c := [...]int{1, 2}  // [...] = "count the elements for me" => [2]int
 	fmt.Println(a, b, c, len(b))
 
 	// You'll almost always use SLICES instead of arrays.

@@ -1,10 +1,11 @@
 // Run with: go run ./10-http-server
 // Then in another terminal:
-//   curl localhost:8080/
-//   curl localhost:8080/health
-//   curl localhost:8080/users
-//   curl -X POST localhost:8080/users -d '{"name":"Carol","email":"c@x.com"}'
-//   curl localhost:8080/users/1
+//
+//	curl localhost:8080/
+//	curl localhost:8080/health
+//	curl localhost:8080/users
+//	curl -X POST localhost:8080/users -d '{"name":"Carol","email":"c@x.com"}'
+//	curl localhost:8080/users/1
 //
 // Stop the server with Ctrl+C.
 //

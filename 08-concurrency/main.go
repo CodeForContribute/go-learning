@@ -6,6 +6,7 @@
 // Future for a moment. Go's model is:
 //   - goroutines: insanely cheap "threads" (you can run millions). Start with `go`.
 //   - channels:   typed pipes goroutines use to communicate safely.
+//
 // The mantra: "Don't communicate by sharing memory; share memory by communicating."
 package main
 

@@ -2,11 +2,12 @@
 // Note this is NOT package main — testing usually targets library packages.
 //
 // Run the tests with:
-//   go test ./11-testing            # quiet
-//   go test -v ./11-testing         # verbose, shows each test
-//   go test -run Fib ./11-testing   # run only tests matching "Fib"
-//   go test -bench . ./11-testing   # run benchmarks
-//   go test -cover ./11-testing     # show coverage %
+//
+//	go test ./11-testing            # quiet
+//	go test -v ./11-testing         # verbose, shows each test
+//	go test -run Fib ./11-testing   # run only tests matching "Fib"
+//	go test -bench . ./11-testing   # run benchmarks
+//	go test -cover ./11-testing     # show coverage %
 package mathutil
 
 import "errors"

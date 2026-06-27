@@ -28,10 +28,10 @@ func structBasics() {
 	fmt.Println("\n-- struct basics --")
 
 	// Several ways to create a struct value:
-	p1 := Point{1, 2}              // positional (order matters)
-	p2 := Point{X: 3, Y: 4}        // named fields (preferred — clear & safe)
-	var p3 Point                   // zero value => {0 0}
-	p4 := &Point{X: 5}             // pointer to a struct; Y defaults to 0
+	p1 := Point{1, 2}       // positional (order matters)
+	p2 := Point{X: 3, Y: 4} // named fields (preferred — clear & safe)
+	var p3 Point            // zero value => {0 0}
+	p4 := &Point{X: 5}      // pointer to a struct; Y defaults to 0
 
 	fmt.Println(p1, p2, p3, *p4)
 	fmt.Println("p2.X =", p2.X)
@@ -71,12 +71,12 @@ func pointersDemo() {
 	// JAVA: objects are always references; in Go you choose value vs pointer.
 	x := 10
 	ptr := &x
-	*ptr = 20      // change x through the pointer
+	*ptr = 20 // change x through the pointer
 	fmt.Println("x is now", x)
 
 	// Pointer receiver lets a method modify the struct.
 	p := Point{1, 1}
-	p.Scale(5)     // Go auto-takes &p for you here
+	p.Scale(5)                     // Go auto-takes &p for you here
 	fmt.Println("after Scale:", p) // {5 5}
 
 	// RULE OF THUMB:
@@ -90,7 +90,7 @@ func pointersDemo() {
 // EMBEDDING: Go's composition mechanism. There is NO inheritance.
 // JAVA: instead of `class Admin extends User`, you EMBED User inside Admin.
 type Admin struct {
-	User        // embedded — Admin "gets" User's fields and methods
+	User  // embedded — Admin "gets" User's fields and methods
 	Level int
 }
 

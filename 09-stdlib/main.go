@@ -26,7 +26,7 @@ type Article struct {
 	Title    string   `json:"title"`
 	Views    int      `json:"views"`
 	Tags     []string `json:"tags"`
-	Internal string   `json:"-"`              // "-" means: never serialize this
+	Internal string   `json:"-"`                // "-" means: never serialize this
 	Author   string   `json:"author,omitempty"` // omit if empty
 }
 

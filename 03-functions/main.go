@@ -79,9 +79,9 @@ func sum(nums ...int) int {
 func variadics() {
 	fmt.Println("\n-- variadics --")
 	fmt.Println(sum(1, 2, 3))
-	fmt.Println(sum())               // zero args is fine
+	fmt.Println(sum()) // zero args is fine
 	xs := []int{4, 5, 6}
-	fmt.Println(sum(xs...))          // spread a slice into a variadic with ...
+	fmt.Println(sum(xs...)) // spread a slice into a variadic with ...
 }
 
 func closures() {
